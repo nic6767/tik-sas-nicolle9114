@@ -1,0 +1,372 @@
+/* ===== VARIABEL TEMA FANCY NANCY ===== */
+:root {
+    --bg-cream: #fff7fb;
+    --card-bg: rgba(255, 255, 255, 0.95);
+    --plum: #6c2d7c;
+    --plum-dark: #491a57;
+    --rose: #e04f8b;
+    --rose-soft: #ffe4f0;
+    --lavender: #f3e8ff;
+    --lavender-border: #d8b4fe;
+    --text-main: #2f243a;
+    --text-muted: #5e516b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    color: var(--text-main);
+    background: url('TIK-Background.jpg') center/cover fixed, #fff7fb;
+    line-height: 1.65;
+}
+
+/* ===== HEADER FANCY NANCY (SAMA DENGAN HALAMAN LAIN) ===== */
+.fancy-header {
+    background: url('TIK (Header).png') center/cover no-repeat, linear-gradient(125deg, #fce7f3 0%, #ede9fe 52%, #e0f2fe 100%);
+    min-height: 175px;
+    padding: 28px 20px;
+    border-bottom: 4px solid #ffffff;
+    box-shadow: 0 6px 18px rgba(108, 45, 124, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.header-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.88);
+    padding: 16px 28px;
+    border-radius: 20px;
+    border: 3px solid #f9a8d4;
+}
+
+.badge-extraordinaire {
+    display: inline-block;
+    background: #ffffff;
+    color: var(--rose);
+    font-weight: 800;
+    font-size: 0.8rem;
+    letter-spacing: 0.8px;
+    padding: 5px 16px;
+    border-radius: 999px;
+    border: 2px solid #f9a8d4;
+    margin-bottom: 10px;
+}
+
+.fancy-header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.7rem, 3.8vw, 2.6rem);
+    font-weight: 700;
+    color: var(--plum-dark);
+    line-height: 1.2;
+}
+
+.header-sub {
+    margin-top: 8px;
+    font-weight: 700;
+    color: var(--plum);
+    font-size: 0.98rem;
+}
+
+/* ===== RUNNING TEXT ALA NEWS REPORT ===== */
+.news-ticker {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border-top: 3px solid var(--rose);
+    border-bottom: 3px solid var(--rose);
+    overflow: hidden;
+    height: 44px;
+    box-shadow: 0 3px 10px rgba(224, 79, 139, 0.1);
+}
+
+.bottom-ticker {
+    max-width: 1148px;
+    margin: 24px auto 0;
+    border-radius: 14px;
+    border: 2.5px solid var(--rose);
+}
+
+.ticker-tag {
+    background: linear-gradient(90deg, var(--plum), var(--rose));
+    color: #ffffff;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.6px;
+    padding: 0 16px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+.ticker-viewport {
+    flex: 1;
+    overflow: hidden;
+}
+
+.ticker-track {
+    display: inline-flex;
+    white-space: nowrap;
+    animation: tickerSlide 32s linear infinite;
+}
+
+.ticker-track:hover {
+    animation-play-state: paused;
+}
+
+.ticker-track span {
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--plum-dark);
+    padding-right: 48px;
+}
+
+.ticker-track span::after {
+    content: " ✦";
+    color: var(--rose);
+    margin-left: 12px;
+}
+
+@keyframes tickerSlide {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* ===== NAVIGASI TOMBOL GAMBAR (SAMA PERSIS DENGAN HALAMAN LAIN) ===== */
+.main-nav {
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 3px dashed #e9d5ff;
+    padding: 10px 14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-img {
+    display: inline-block;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 3px solid #fde047;
+    box-shadow: 0 4px 10px rgba(108, 45, 124, 0.14);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-img:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 7px 15px rgba(224, 79, 139, 0.32);
+}
+
+.btn-img img {
+    display: block;
+    height: 42px;
+    width: auto;
+}
+
+/* ===== KONTEN UTAMA & KARTU ===== */
+.page-wrapper {
+    max-width: 1180px;
+    margin: 28px auto 40px;
+    padding: 0 16px;
+}
+
+.panel-card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 28px 24px;
+    margin-bottom: 26px;
+    border: 3px solid #f9a8d4;
+    box-shadow: 0 8px 24px rgba(108, 45, 124, 0.08);
+}
+
+.pill-label {
+    display: inline-block;
+    background: var(--lavender);
+    color: var(--plum);
+    font-weight: 800;
+    font-size: 0.78rem;
+    padding: 4px 12px;
+    border-radius: 999px;
+    border: 1.5px solid var(--lavender-border);
+    margin-bottom: 8px;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 22px;
+}
+
+.section-header h2 {
+    font-family: 'Fredoka', sans-serif;
+    color: var(--plum-dark);
+    font-size: 1.65rem;
+    margin-bottom: 6px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 0.96rem;
+}
+
+/* Salam Redaksi & Apa itu SDGs */
+.salam-box {
+    background: linear-gradient(135deg, #fff0f6, #f8f0fc);
+    border: 2px solid #f9a8d4;
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.salam-box h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.85rem;
+    color: var(--rose);
+    margin-bottom: 8px;
+}
+
+.apa-sdgs-box {
+    background: #fcfaff;
+    border: 2px solid var(--lavender-border);
+    border-radius: 18px;
+    padding: 22px;
+}
+
+.apa-sdgs-box h3 {
+    font-family: 'Fredoka', sans-serif;
+    color: var(--plum);
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+/* ===== FLASHCARDS 17 SDGs ===== */
+.flashcard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+    gap: 16px;
+}
+
+.flip-card {
+    perspective: 900px;
+    height: 195px;
+    cursor: pointer;
+    outline: none;
+}
+
+.flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-inner,
+.flip-card:focus .flip-inner,
+.flip-card:active .flip-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    border-radius: 18px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.08);
+}
+
+.flip-front {
+    background: var(--sdg-color);
+    color: #ffffff;
+    border: 3px solid #ffffff;
+}
+
+.sdg-num {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.8rem;
+    background: rgba(0, 0, 0, 0.22);
+    padding: 2px 10px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+}
+
+.sdg-icon {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.flip-front h4 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.98rem;
+    line-height: 1.25;
+}
+
+.flip-front small {
+    margin-top: 8px;
+    font-size: 0.72rem;
+    opacity: 0.9;
+}
+
+.flip-back {
+    background: #ffffff;
+    color: var(--text-main);
+    border: 3px solid var(--sdg-color);
+    transform: rotateY(180deg);
+    justify-content: flex-start;
+    padding-top: 14px;
+}
+
+.flip-back h4 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.9rem;
+    color: var(--sdg-color);
+    margin-bottom: 6px;
+}
+
+.flip-back p {
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: var(--text-muted);
+}
+
+/* ===== BACK TO HOME & FOOTER ===== */
+.home-footer {
+    text-align: center;
+    margin: 32px 0 20px;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 16px;
+    margin-top: 24px;
+    background: var(--plum-dark);
+    color: #ffffff;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.4px;
+}
